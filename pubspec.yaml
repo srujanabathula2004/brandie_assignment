@@ -1,0 +1,34 @@
+name: brandie_assignment
+description: Brandie Flutter Assignment
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.0
+  flutter_svg: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+# Uncomment or update the `assets` section below after creating the referenced
+# directory (e.g. create `assets/icons/`) or adjust the path to an existing
+# asset directory.
+#
+
+  assets:
+   - assets/icons/
+   - assets/images/
